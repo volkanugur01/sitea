@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sitea · Sitea</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html">Sitea</a>
+<nav><a href="privacy.html"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span data-l="tr">Şartlar</span><span data-l="en">Terms</span></a><a href="support.html"><span data-l="tr">Destek</span><span data-l="en">Support</span></a></nav>
+<div class="lang"><button data-k="tr" onclick="setLang('tr')">TR</button> <button data-k="en" onclick="setLang('en')">EN</button></div></header>
+<main>
+<div data-l="tr"><div class="hero"><h1>Sitea</h1><p>Şantiye günlüğü: projeler, günlük kayıtlar ve takip edilecek konular tek yerde.</p></div></div>
+<div data-l="en"><div class="hero"><h1>Sitea</h1><p>Your construction site journal: projects, daily entries and follow-up issues in one place.</p></div></div>
+</main>
+<footer>© 2026 Sitea · <span data-l="tr">Yayıncı: Volkan Ugur</span><span data-l="en">Publisher: Volkan Ugur</span></footer>
+<script>
+(function(){var s;try{s=localStorage.getItem('lang')}catch(e){}
+var l=s||((navigator.language||'en').toLowerCase().indexOf('tr')==0?'tr':'en');
+function set(x){document.documentElement.lang=x;try{localStorage.setItem('lang',x)}catch(e){}
+document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.k==x)})}
+window.setLang=set;set(l)})();
+</script></body></html>
